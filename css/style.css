@@ -87,8 +87,9 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 .hero-trust span{display:inline-flex;align-items:center;gap:6px}
 .hero-trust span::before{content:"✓";color:var(--em-m);font-weight:900}
 .hig{display:flex;justify-content:center;width:100%}
-.hero-frame{width:100%;max-width:480px;background:#fff;padding:16px;border-radius:24px;border:1px solid var(--bdr-s);box-shadow:var(--shadow-lg)}
-.hero-frame img{display:block;width:100%;height:auto;max-height:390px;object-fit:contain;border-radius:14px}
+.hero-frame{width:100%;max-width:340px;background:#fff;padding:24px;border-radius:24px;border:1px solid var(--bdr-s);box-shadow:var(--shadow-lg);display:flex;justify-content:center;align-items:center}
+.hero-frame a{display:block;border-radius:12px}
+.hero-frame img{display:block;width:auto;max-width:100%;max-height:360px;height:auto;object-fit:contain;margin:0 auto;filter:drop-shadow(0 14px 26px rgba(15,23,42,.18))}
 
 /* SPECS BAR & QUICK TOC */
 .strip{background:var(--dark);padding:20px 24px;border-bottom:1px solid rgba(255,255,255,.08)}
