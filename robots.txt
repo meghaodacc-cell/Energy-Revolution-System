@@ -8,4 +8,4 @@ Crawl-delay: 2
 User-agent: *
 Allow: /
 
-Sitemap: https://energy-revolution-system.vercel.app/sitemap.xml
+Sitemap: https://energyrevolutionsystem-us.vercel.app/sitemap.xml
