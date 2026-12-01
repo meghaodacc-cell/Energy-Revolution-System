@@ -1,0 +1,11 @@
+# robots.txt — Energy Revolution System
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 2
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 2
+User-agent: *
+Allow: /
+
+Sitemap: https://energy-revolution-system.vercel.app/sitemap.xml
