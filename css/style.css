@@ -38,7 +38,7 @@ body{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'H
 img,svg{max-width:100%;height:auto}
 a{color:var(--em);text-underline-offset:3px}
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--amb-b);outline-offset:2px}
-.hi>*,.win>*,.guin>*,.pc-grid>*,.sci-grid>*,.howl>*,.wfg>*,.rg>*,.mech-grid>*,.chk-grid>*,.ifn>*,.why-grid>*,.cre-grid>*{min-width:0}
+.hi>*,.win>*,.guin>*,.pc-grid>*,.sci-grid>*,.howl>*,.wfg>*,.rg>*,.mech-grid>*,.chk-grid>*,.ifn>*,.why-grid>*,.cre-grid>*,.trust-row>*,.calc-grid>*{min-width:0}
 
 .skip-link{position:absolute;left:-9999px;top:0;background:var(--em);color:#fff;padding:10px 18px;font-weight:700;z-index:300}
 .skip-link:focus{left:14px;top:14px;border-radius:8px}
@@ -251,22 +251,54 @@ footer{background:#020617;padding:40px 24px 32px;border-top:1px solid rgba(255,2
 .fcp{text-align:center;font-size:.85rem;color:#CBD5E1;margin-top:16px}
 .fcp a{color:var(--em-lt);text-decoration:none;font-weight:700}
 
+/* QUICK 4-CARD TRUST ROW */
+.trust-row{max-width:var(--maxw);margin:24px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.trust-pill{background:#fff;border:1px solid var(--bdr-s);border-top:3px solid var(--em-m);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow-sm)}
+.trust-pill h3{font-size:.94rem;font-weight:800;color:var(--ink);margin-bottom:4px}
+.trust-pill p{font-size:.86rem;color:var(--muted);line-height:1.55;margin:0}
+
+/* INTERACTIVE SAVINGS & BUDGET CALCULATOR */
+.calc-wrap{background:#fff;border:1px solid var(--bdr-s);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-lg)}
+.calc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:32px;align-items:stretch}
+.calc-controls{display:flex;flex-direction:column;gap:20px}
+.calc-ctrl label,.calc-lbl{display:flex;justify-content:space-between;align-items:center;font-size:.94rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+.calc-val{color:var(--em);font-weight:900;font-variant-numeric:tabular-nums}
+.calc-range{width:100%;accent-color:var(--em-m);cursor:pointer;height:6px}
+.calc-scale{display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted-lt);margin-top:4px;font-weight:600}
+.calc-pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.calc-tier{background:var(--bg-alt);border:1.5px solid var(--bdr-s);border-radius:10px;padding:10px 8px;font-family:inherit;font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .16s;text-align:center;line-height:1.35}
+.calc-tier span{display:block;font-size:.74rem;font-weight:600;color:var(--muted-lt);margin-top:2px}
+.calc-tier.active,.calc-tier:hover{border-color:var(--em-m);background:var(--em-bg);color:var(--em)}
+.calc-results{background:var(--dark);color:#E2E8F0;border-radius:var(--radius);padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.calc-kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.calc-kpi{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10);border-radius:12px;padding:14px 16px}
+.calc-kpi.featured{grid-column:1 / -1;background:rgba(16,185,129,.14);border-color:rgba(110,231,183,.32)}
+.calc-k-lbl{display:block;font-size:.73rem;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:#CBD5E1;margin-bottom:4px}
+.calc-k-num{display:block;font-size:1.55rem;font-weight:900;color:var(--amb-lt);line-height:1.15;font-variant-numeric:tabular-nums}
+.calc-kpi.featured .calc-k-num{color:var(--em-lt);font-size:1.8rem}
+.calc-note{font-size:.8rem;color:#94A3B8;line-height:1.55;margin:0}
+
+/* VALUE STACK CARD */
+.val-box{background:var(--em-bg);border:1px solid var(--em-bdr);border-radius:var(--radius-lg);padding:24px 28px;margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px}
+.val-box h3{font-size:1.05rem;font-weight:900;color:var(--ink);margin-bottom:4px}
+.val-box p{font-size:.92rem;color:var(--muted);margin:0;max-width:620px}
+
 @media(max-width:980px){
-  .hi,.win,.guin{grid-template-columns:1fr;gap:32px}
+  .hi,.win,.guin,.calc-grid{grid-template-columns:1fr;gap:32px}
   .hig{order:-1}
   .strip-in{grid-template-columns:repeat(3,1fr)}
   .ss{border-right:none}
-  .sci-grid,.wfg,.rg,.chk-grid,.why-grid,.cre-grid{grid-template-columns:1fr 1fr}
+  .sci-grid,.wfg,.rg,.chk-grid,.why-grid,.cre-grid,.trust-row{grid-template-columns:1fr 1fr}
 }
 @media(max-width:720px){
   .nm{display:none}
   .hb{display:flex}
-  .callouts,.mech-grid,.howl,.pc-grid,.sci-grid,.wfg,.rg,.chk-grid,.why-grid,.cre-grid{grid-template-columns:1fr}
+  .callouts,.mech-grid,.howl,.pc-grid,.sci-grid,.wfg,.rg,.chk-grid,.why-grid,.cre-grid,.trust-row,.calc-pills,.calc-kpis{grid-template-columns:1fr}
   .strip-in{grid-template-columns:repeat(2,1fr)}
   .sec{padding:52px 16px}
   .hero{padding:36px 16px}
   .ni{padding:0 16px}
-  .gua-box{padding:24px 20px}
+  .gua-box,.calc-wrap{padding:24px 18px}
   .guin{text-align:center}
   .hbtns .ba,.hbtns .bo{width:100%}
 }
