@@ -254,7 +254,7 @@ footer{background:#020617;padding:40px 24px 32px;border-top:1px solid rgba(255,2
 /* QUICK 4-CARD TRUST ROW */
 .trust-row{max-width:var(--maxw);margin:24px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .trust-pill{background:#fff;border:1px solid var(--bdr-s);border-top:3px solid var(--em-m);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow-sm)}
-.trust-pill h3{font-size:.94rem;font-weight:800;color:var(--ink);margin-bottom:4px}
+.trust-pill .trust-h{font-size:.94rem;font-weight:800;color:var(--ink);margin-bottom:4px}
 .trust-pill p{font-size:.86rem;color:var(--muted);line-height:1.55;margin:0}
 
 /* INTERACTIVE SAVINGS & BUDGET CALCULATOR */
