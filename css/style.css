@@ -127,10 +127,17 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
 /* REVIEWS */
 .rg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .rc{background:#fff;border:1px solid var(--bdr);border-top:4px solid var(--em-m);border-radius:var(--radius-lg);padding:24px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
-.r-stars{color:var(--amb-b);font-size:1rem;letter-spacing:2px;margin-bottom:6px}
-.rbg{font-size:.73rem;font-weight:800;color:var(--em);text-transform:uppercase;letter-spacing:.8px;margin-bottom:12px}
+.r-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.r-avatar{width:64px;height:64px;border-radius:14px;object-fit:cover;flex-shrink:0;border:2px solid var(--em-bdr);box-shadow:var(--shadow-sm)}
+.r-stars{color:var(--amb-b);font-size:1rem;letter-spacing:2px;margin-bottom:4px}
+.rbg{font-size:.72rem;font-weight:800;color:var(--em);text-transform:uppercase;letter-spacing:.8px;margin:0}
 .rt{font-size:.94rem;line-height:1.72;color:var(--muted);font-style:italic;flex:1}
 .rn{margin-top:14px;padding-top:12px;border-top:1px solid var(--bdr);font-weight:700;color:var(--ink);font-size:.88rem}
+
+/* CHART & BUNDLE SHOWCASE */
+.media-card{background:#fff;border:1px solid var(--bdr-s);border-radius:var(--radius-lg);padding:20px;box-shadow:var(--shadow);text-align:center;margin:0 auto 28px;max-width:780px}
+.media-card img{display:block;width:100%;max-width:720px;margin:0 auto;border-radius:10px}
+.media-cap{font-size:.82rem;color:var(--muted-lt);margin-top:10px;font-weight:600}
 
 /* WHAT IS IT */
 .win{display:grid;grid-template-columns:1.3fr .9fr;align-items:center;gap:48px}
